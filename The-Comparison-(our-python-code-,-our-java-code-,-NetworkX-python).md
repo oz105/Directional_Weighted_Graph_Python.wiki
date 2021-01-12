@@ -14,7 +14,7 @@ the six graphs are:
 6.G_30000_240000 - 30000 Vertices and 240000 Edges
 
                                                               
-                                                 ##Comparison table of the shortest path
+                                                Comparison table of the shortest path
 
 ![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/shortest%20path.jpg)
 
@@ -22,7 +22,7 @@ the six graphs are:
 
 
 
-                                                   ##Comparison graph of the shortest path
+                                                  Comparison graph of the shortest path
 
 
 
