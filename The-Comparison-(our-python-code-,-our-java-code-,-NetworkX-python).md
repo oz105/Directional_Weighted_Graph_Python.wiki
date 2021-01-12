@@ -1,5 +1,6 @@
 We did a comparison of the run time on 6 graphs from small graph to a big one
 the six graphs are:
+
 1.G_10_80 - 10 Vertices and 80 Edges
 
 2.G_100_800 - 100 Vertices and 800 Edges
@@ -11,3 +12,24 @@ the six graphs are:
 5.G_20000_160000 - 20000 Vertices and 160000 Edges
 
 6.G_30000_240000 - 30000 Vertices and 240000 Edges
+
+                                                              
+                                                    Comparison table of the shortest path
+
+![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/shortest%20path.jpg)
+
+
+
+
+
+                                                   Comparison graph of the shortest path
+
+
+
+![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/graph%20shortest%20path.jpg)
+
+
+
+
+
+
