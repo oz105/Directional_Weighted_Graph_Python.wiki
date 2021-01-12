@@ -13,8 +13,21 @@ This class contains methods that help the user to get information about the grap
 6. connected_component - there is 2 method with that name one of them return a list of lists that contains all the scc (strongly connected 
                          component) in the graph and the other will return only the scc of particular node we will give the method the id. 
 7.plot graph - this method will open a window that draw the graph this object holds 
-               its look like this:
- 
+               
+
+its look like this:
+
+
+![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/1.jpg)
+
+
+
+
+
+
+
+ ![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/2.jpg)
+
 
 
 
