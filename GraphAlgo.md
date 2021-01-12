@@ -10,16 +10,22 @@ This class contains methods that help the user to get information about the grap
                   algorithm below.
 4. save - saves this DIGraph to the given file name save it in Json file.
 5. load - This method load a graph to this graph algorithm.need to give this method Json file.
+6. connected_component - there is 2 method with that name one of them return a list of lists that contains all the scc (strongly connected 
+                         component) in the graph and the other will return only the scc of particular node we will give the method the id. 
+7.plot graph - this method will open a window that draw the graph this object holds 
+               its look like this:
+ 
 
 
-## the algorithms we use:
+
+### the algorithms we use:
 
 
-### Kosaraju's algorithm - for scc
+#### Kosaraju's algorithm - for scc
 
 First of all, this is a method that didn't come from the interface, but if helps the method that the interface does contain. This method named kosarajus, it gets a int named start from the graph, and the method run on the graph from this node start 2 times. In the first time we will run over it by the direction of the edges and to every node we mange to get we save his id in  dictionary called "visited" and changed his value to "1" keep runnig until we succeeded run the all nodes we can reach to. Now we will run again the secound time , but in this run we will run on the oppsite direction of the edges because we want to check if there is a way to get to the node start from each node we get in the first run time. Again we have a dictionary called "oppsite_visited"  and evrey node we reach to we will change his value in the dictionary to "1" when we done we will take only the nodes that shows up in both dictionarys meaning in the list we will return only nodes that present in the dictionary called "oppsite_visited" and present in the dictionary called "visited". this method will help us to implements the method connected_component.
 
-### Dijkstra algorithm - for shorthest path
+#### Dijkstra algorithm - for shorthest path
 
 this method implements the Dijkstra algorithm.
 in this method we will mark all the nodes as unvisited (Tag = 0 -> means unvisited)
