@@ -20,3 +20,5 @@ In DiGraph we used in dictionary named vertices_of_graph this dictionary holds a
 9. e_size - this method will return the number of the edges in the graph .
 10. get_mc - this method will return the number of the changes in the graph .
 11. __eq__ -> equals - we need to give this method a DiGraph and it will return true if this graph and the graph we gave is the same . 
+
+
