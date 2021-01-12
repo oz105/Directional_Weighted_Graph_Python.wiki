@@ -33,7 +33,7 @@ the six graphs are:
 
 
 
-                                              Comparison table of the connected_component
+                                              Comparison table of the connected_components
 
 
 
