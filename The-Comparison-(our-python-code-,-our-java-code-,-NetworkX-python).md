@@ -33,3 +33,28 @@ the six graphs are:
 
 
 
+                                              Comparison table of the connected_component
+
+
+
+
+
+![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/connected_component%20ggg.jpg)
+
+
+
+
+
+
+
+
+                                           Comparison graph of the shortest connected_component
+
+
+![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/connected_component%20g.jpg)
+
+
+
+
+
+
