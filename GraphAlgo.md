@@ -2,7 +2,7 @@
 This class implements the interface GraphAlgoInterface, it creates a new type, that contains only a graph named graph_algo.
 This class contains methods that help the user to get information about the graph and about nodes and edges in it.
 
-### the methods we have in this Class are :
+#### the methods we have in this Class are :
 1. init - this method initialize the graph, which this set algorithms operates on.
 2. getGraph - this method will return the DWGraph of which this class works on.
 3. shortestPath - we need to give 2 keys of nodes and this method will reurns a List of nodes of the shortest path between them
