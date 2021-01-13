@@ -39,7 +39,7 @@ the six graphs are:
 
 
 
-![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/connected_component%20ggg.jpg)
+![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/Connected%20components%20table.jpg)
 
 
 
@@ -51,7 +51,7 @@ the six graphs are:
                                            Comparison graph of the connected_components
 
 
-![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/sss.jpg)
+![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/Connected%20components%20graph.jpg)
 
 
 
@@ -60,7 +60,7 @@ the six graphs are:
 
 
 
-![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/cccc.jpg)
+![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/Connected%20component%20for%201%20table.jpg)
 
 
 
@@ -69,7 +69,7 @@ the six graphs are:
                                           Comparison graph of the connected_component
 
 
-![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/ccc.jpg)
+![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/Connected%20component%20for%201%20graph.jpg)
 
 
 
