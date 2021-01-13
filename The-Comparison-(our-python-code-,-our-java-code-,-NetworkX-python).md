@@ -26,7 +26,7 @@ the six graphs are:
 
 
 
-![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/graph%20shortest%20path.jpg)
+![](https://github.com/oz105/Directional_Weighted_Graph_Python/blob/main/wiki%20Images/Shortest%20path%20graph.jpg)
 
 
 
