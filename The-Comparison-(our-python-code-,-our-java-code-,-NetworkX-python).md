@@ -1,5 +1,6 @@
 We did a comparison of the run time on 6 graphs from small graph to a big one
 The comparison was on computer with i7 - 8565U processor and 16 GB ram.
+
 the six graphs are:
 
 1.G_10_80 - 10 Vertices and 80 Edges
